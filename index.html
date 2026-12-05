@@ -31,7 +31,7 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="estilos.css">
 
@@ -176,7 +176,7 @@
   <header class="site-header">
     <nav class="nav" aria-label="Menú principal">
       	<a href="#inicio" class="logo" aria-label="U'Coffee, ir al inicio">
-		<img src="imagenes_header/logo_ucoffee_1.svg" alt="U'Coffee" width="140" height="40">
+		<img src="imagenes_header/logo_ucoffee_1.svg" alt="U'Coffee" width="140" height="40" title="Logotipo de U'Coffee">
 		</a>
       <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
       <ul id="menu" class="menu">
@@ -192,21 +192,21 @@
 
   <main>
     <!-- INICIO: slider de 3 banners (imagenes_header) -->
-    <section id="inicio" class="hero" aria-label="Inicio">
-    <img class="hero-slide activo" src="imagenes_header/banner_ucoffee_1.webp" alt="Banner 1 de U'Coffee: café colombiano de especialidad" width="1600" height="700">
-    <img class="hero-slide" src="imagenes_header/banner_ucoffee_3.webp" alt="Banner 2 de U'Coffee: café colombiano de especialidad" width="1600" height="700" loading="lazy">
-    <img class="hero-slide" src="imagenes_header/banner_ucoffee_4.webp" alt="Banner 3 de U'Coffee: café colombiano de especialidad" width="1600" height="700" loading="lazy">
+    <section id="inicio" class="hero" role="region" aria-roledescription="carrusel" aria-label="Banners principales de U'Coffee. Usa las flechas izquierda y derecha para cambiar de banner." tabindex="0">
+    <img class="hero-slide activo" src="imagenes_header/banner_ucoffee_1.webp" alt="Banner 1 de U'Coffee: café colombiano de especialidad" width="1600" height="700" title="Banner principal de U'Coffee: café colombiano de especialidad">
+    <img class="hero-slide" src="imagenes_header/banner_ucoffee_3.webp" alt="Banner 2 de U'Coffee: café colombiano de especialidad" width="1600" height="700" loading="lazy" title="Banner de U'Coffee: café colombiano de especialidad">
+    <img class="hero-slide" src="imagenes_header/banner_ucoffee_4.webp" alt="Banner 3 de U'Coffee: café colombiano de especialidad" width="1600" height="700" loading="lazy" title="Banner de U'Coffee: café colombiano de especialidad">
       <div class="hero-texto">
         <h1>Café colombiano de especialidad</h1>
         <p>Granos de origen cultivados en las montañas de Colombia, tostados para contar su historia en cada taza.</p>
         <a class="btn" href="#sabores">Conoce nuestros cafés</a>
       </div>
-      <div class="hero-dots" aria-label="Seleccionar banner"></div>
+      <div class="hero-controls" aria-label="Controles del banner"><div class="hero-dots" role="group" aria-label="Seleccionar banner"></div><button type="button" class="hero-pause" aria-label="Pausar presentación" aria-pressed="false">Pausar</button></div>
     </section>
 
     <!-- ORÍGENES (imagenes_origen) -->
     <section id="origenes" class="origenes" aria-labelledby="t-origenes">
-      <img class="origenes-fondo" src="imagenes_origen/origenes_ucoffee.webp" alt="Finca cafetera en las montañas de Colombia" width="1600" height="800" loading="lazy">
+      <img class="origenes-fondo" src="imagenes_origen/origenes_ucoffee.webp" alt="Finca cafetera en las montañas de Colombia" width="1600" height="800" loading="lazy" title="Paisaje de una finca cafetera en las montañas de Colombia">
       <div class="origenes-card">
         <p class="badge">Nuestras fincas</p>
         <h2 id="t-origenes" class="titulo-sec">Orígenes</h2>
@@ -222,12 +222,12 @@
           <h2 id="titulo" class="titulo-sec">Sabores que cuentan historias</h2>
           <p class="intro">En esta sección descubrirás una selección exclusiva de los mejores cafés de origen de nuestro país. Cada grano recolectado rinde homenaje al esfuerzo, la pasión y la dedicación de las familias productoras que, generación tras generación, transforman las montañas colombianas en santuarios de excelencia.</p>
         </header>
-        <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Catálogo de cafés">
-          <button type="button" class="flecha prev" aria-label="Ver anteriores"></button>
+        <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Catálogo de cafés. Enfoca esta zona y usa las flechas izquierda y derecha para desplazarte." tabindex="0">
+          <button type="button" class="flecha prev" aria-label="Mostrar elementos anteriores"></button>
           <div class="viewport"><div class="track">
 		<article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Cumbre_Andina.jpg" alt="Empaque de café Arábica Premium Cumbre Andina, origen Nariño" width="446" height="470">
+            <img src="imagenes_producto/Cumbre_Andina.jpg" alt="Empaque de café Arábica Premium Cumbre Andina, origen Nariño" width="446" height="470" title="Empaque de café Cumbre Andina, de origen Nariño">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -237,9 +237,9 @@
             <p class="precio"><data value="39900">$39.900.</data></p>
           </div>
         </article>
-<article class="card">
+        <article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Tradicion_Paisa.jpg" alt="Empaque de café Arábica Premium Tradición Paisa, origen Antioquia" width="446" height="470">
+            <img src="imagenes_producto/Tradicion_Paisa.jpg" alt="Empaque de café Arábica Premium Tradición Paisa, origen Antioquia" width="446" height="470" title="Empaque de café Tradición Paisa, de origen Antioquia">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -249,9 +249,9 @@
             <p class="precio"><data value="39900">$39.900.</data></p>
           </div>
         </article>
-<article class="card">
+        <article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Legado_Volcanico.jpg" alt="Empaque de café Arábica Premium Legado Volcánico, origen Tolima" width="446" height="470">
+            <img src="imagenes_producto/Legado_Volcanico.jpg" alt="Empaque de café Arábica Premium Legado Volcánico, origen Tolima" width="446" height="470" title="Empaque de café Legado Volcánico, de origen Tolima">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -261,9 +261,9 @@
             <p class="precio"><data value="39900">$39.900.</data></p>
           </div>
         </article>
-<article class="card">
+        <article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Bruma_Del_Tayrona.jpg" alt="Empaque de café Arábica Premium Niebla de Huila, origen Huila" width="446" height="470">
+            <img src="imagenes_producto/Bruma_Del_Tayrona.jpg" alt="Empaque de café Arábica Premium Bruma del Tayrona, origen Sierra Nevada de SantaMarta" width="446" height="470" title="Empaque de café Bruma del Tayrona, de la Sierra Nevada de Santa Marta">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -275,7 +275,7 @@
         </article>
 <article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Sierra_Viva.jpg" alt="Empaque de café Arábica Premium Raíz Cafetera, origen Risaralda" width="446" height="470" loading="lazy">
+            <img src="imagenes_producto/Sierra_Viva.jpg" alt="Empaque de café Arábica Premium Sierra Viva, origen Risaralda" width="446" height="470" loading="lazy" title="Empaque de café Sierra Viva, de origen Risaralda">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -287,7 +287,7 @@
         </article>
 <article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Donde_Nace_El_Sol.jpg" alt="Empaque de café Arábica Premium Sierra Cacao, origen Magdalena" width="446" height="470" loading="lazy">
+            <img src="imagenes_producto/Donde_Nace_El_Sol.jpg" alt="Empaque de café Arábica Premium donde nace el sol, origen La Paz Santander" width="446" height="470" loading="lazy" title="Empaque de café Donde Nace el Sol, de origen La Paz, Santander">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -299,7 +299,7 @@
         </article>
 <article class="card">
           <div class="foto">
-            <img src="imagenes_producto/Jardin_De_Colores.jpg" alt="Empaque de café Arábica Premium Sierra Cacao, origen Magdalena" width="446" height="470" loading="lazy">
+            <img src="imagenes_producto/Jardin_De_Colores.jpg" alt="Empaque de café Arábica Premium Jardin de Colores, origen Salento Quindío" width="446" height="470" loading="lazy" title="Empaque de café Jardín de Colores, de origen Salento, Quindío">
           </div>
           <div class="info">
             <p class="tipo">Arábica Premium</p>
@@ -310,7 +310,7 @@
           </div>
         </article>
           </div></div>
-          <button type="button" class="flecha next" aria-label="Ver más"></button>
+          <button type="button" class="flecha next" aria-label="Mostrar elementos siguientes"></button>
         </div>
       </div>
     </section>
@@ -320,8 +320,8 @@
       <div class="contenedor">
         <h2 id="t-prep" class="titulo-sec">Preparaciones</h2>
         <p class="intro">Aprende a preparar tu café en casa con nuestras guías en video.</p>
-        <div class="carousel videos" role="region" aria-roledescription="carrusel" aria-label="Videos de preparaciones">
-          <button type="button" class="flecha prev" aria-label="Ver anteriores"></button>
+        <div class="carousel videos" role="region" aria-roledescription="carrusel" aria-label="Videos de preparaciones. Enfoca esta zona y usa las flechas izquierda y derecha para desplazarte." tabindex="0">
+          <button type="button" class="flecha prev" aria-label="Mostrar elementos anteriores"></button>
           <div class="viewport"><div class="track">
             <figure class="slide"><div class="video"><iframe src="https://www.youtube.com/embed/2LkT9G08F88?" title="Preparación de café: Método V60" referrerpolicy="strict-origin-when-cross-origin" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Muy pronto en Bogotá</figcaption></figure>
             <figure class="slide"><div class="video"><iframe src="https://www.youtube.com/embed/WOrRqEp4_Ls?" title="Preparación de café: Prensa francesa" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>U´Coffee al mejor precio</figcaption></figure>
@@ -330,7 +330,7 @@
             <figure class="slide"><div class="video"><iframe src="https://www.youtube.com/embed/XGX3ncQVx9E?" title="Preparación de café: Moka italiana" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Capuccino</figcaption></figure>
             <figure class="slide"><div class="video"><iframe src="https://www.youtube.com/embed/U94sWLbRij8?" title="Preparación de café: Cold brew" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div><figcaption>Cremar leche</figcaption></figure>
           </div></div>
-          <button type="button" class="flecha next" aria-label="Ver más"></button>
+          <button type="button" class="flecha next" aria-label="Mostrar elementos siguientes"></button>
         </div>
       </div>
     </section>
@@ -344,7 +344,7 @@
         <div class="short"><iframe src="https://www.youtube.com/embed/iXCkvhNG4vU?si=SlxfgGQGthNE6loA" title="Short de YouTube 1 de U'Coffee" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <div class="short"><iframe src="https://www.youtube.com/embed/qZjqdOfa6Ww?si=J5Xlb0wM8vfLMEhF" title="Short de YouTube 2 de U'Coffee" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         <div class="short"><iframe src="https://www.youtube.com/embed/O4-8MxDTHCw?si=s9LZVUmyP9hGGhHp" title="Short de YouTube 3 de U'Coffee" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
-        <div class="short"><iframe src="https://www.youtube.com/embed//jsakhXTh5kk?si=bDIe3Xta2GjfbDia" title="Short de YouTube 4 de U'Coffee" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
+        <div class="short"><iframe src="https://www.youtube.com/embed/jsakhXTh5kk?si=bDIe3Xta2GjfbDia" title="Short de YouTube 4 de U'Coffee" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe></div>
         </div>
         <a class="btn" href="https://www.youtube.com/@UCoffeeColombia" target="_blank" rel="noopener noreferrer">Ver canal en YouTube</a>
       </div>
